@@ -1,0 +1,27 @@
+# Poker open data (PokerEFX)
+
+Free, citable Texas Hold'em datasets computed by [PokerEFX](https://pokerefx.com/), a free tournament poker study site
+(GTO preflop charts, push/fold charts, ICM and equity calculators, hand replayer and a simulator that grades every decision).
+
+| Dataset | What it is | File |
+|---|---|---|
+| [Preflop equity of the 169 hands](preflop-equity/) | All-in preflop equity of every starting hand vs 1, 2 and 5 random hands (Monte Carlo, 6 million deals each) | [`preflop-equity-169.csv`](preflop-equity/preflop-equity-169.csv) |
+| [Push/fold ranges, 6-max ChipEV](push-fold/) | Solver strategy for 2–14 bb stacks: first-in shove/raise/limp/fold for UTG–SB and BB calling vs an SB all-in | [`push-fold-6max-chipev.csv`](push-fold/push-fold-6max-chipev.csv) |
+
+Interactive versions, explained:
+
+- Preflop equity chart (EN): https://pokerefx.com/en/aprende/equity-manos-preflop.html · (ES) https://pokerefx.com/aprende/equity-manos-preflop.html
+- Push/fold charts (EN): https://pokerefx.com/en/aprende/rangos-push-fold.html · (ES) https://pokerefx.com/aprende/rangos-push-fold.html
+- 1,000+ preflop range pages by spot and stack: https://pokerefx.com/tablas/
+- Embeddable push/fold widget for your site: https://pokerefx.com/embed/push-fold/
+
+## Licence
+
+Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it anywhere, including commercially, crediting
+**PokerEFX (pokerefx.com)** with a link. Code (`eq169.c`): MIT.
+
+## Citation
+
+> PokerEFX (2026). *Poker open data: preflop equity of the 169 starting hands and 6-max push/fold ranges.* https://pokerefx.com/
+
+PokerEFX is a study tool. No real-money gambling, no affiliate links. 18+ · play responsibly.

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link to https://pokerefx.com/"
+title: "Poker open data: preflop equity of the 169 starting hands and 6-max push/fold ranges"
+authors:
+  - name: "PokerEFX"
+    website: "https://pokerefx.com/"
+type: dataset
+license: CC-BY-4.0
+url: "https://pokerefx.com/en/aprende/equity-manos-preflop.html"
+repository-code: "https://github.com/reflexkik-blip/poker-open-data"
+date-released: 2026-12-10
+keywords: [poker, texas-holdem, equity, push-fold, game-theory, dataset]
