@@ -13,6 +13,7 @@ Interactive versions, explained:
 - Preflop equity chart (EN): https://pokerefx.com/en/aprende/equity-manos-preflop.html · (ES) https://pokerefx.com/aprende/equity-manos-preflop.html
 - Push/fold charts (EN): https://pokerefx.com/en/aprende/rangos-push-fold.html · (ES) https://pokerefx.com/aprende/rangos-push-fold.html
 - 1,000+ preflop range pages by spot and stack: https://pokerefx.com/tablas/
+- Free poker courses by level (beginner, advanced, expert: 12 video lessons each, quizzes and an exam): https://pokerefx.com/en/nivel/ · (ES) https://pokerefx.com/nivel/
 - Embeddable push/fold widget for your site: https://pokerefx.com/embed/push-fold/
 
 ## Licence
