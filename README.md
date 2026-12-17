@@ -13,6 +13,8 @@ Interactive versions, explained:
 - Preflop equity chart (EN): https://pokerefx.com/en/aprende/equity-manos-preflop.html · (ES) https://pokerefx.com/aprende/equity-manos-preflop.html
 - Push/fold charts (EN): https://pokerefx.com/en/aprende/rangos-push-fold.html · (ES) https://pokerefx.com/aprende/rangos-push-fold.html
 - 1,000+ preflop range pages by spot and stack: https://pokerefx.com/tablas/
+- Opening range charts by position, 5 to 100 big blinds: [UTG](https://pokerefx.com/en/rangos/open-utg/) · [hijack](https://pokerefx.com/en/rangos/open-hj/) · [cutoff](https://pokerefx.com/en/rangos/open-co/) · [button](https://pokerefx.com/en/rangos/open-btn/) · [small blind](https://pokerefx.com/en/rangos/open-sb/)
+- What is PokerEFX: https://pokerefx.com/en/sobre/ · (ES) https://pokerefx.com/sobre/
 - Free poker courses by level (beginner, advanced, expert: 12 video lessons each, quizzes and an exam): https://pokerefx.com/en/nivel/ · (ES) https://pokerefx.com/nivel/
 - Daily poker quiz (5 tournament hands a day, graded with GTO answers): https://pokerefx.com/en/reto/ · (ES) https://pokerefx.com/reto/
 - Free widgets to embed on your site or blog (daily quiz, push/fold charts): https://pokerefx.com/en/widgets/ · (ES) https://pokerefx.com/widgets/
