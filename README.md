@@ -15,7 +15,7 @@ Interactive versions, explained:
 - 1,000+ preflop range pages by spot and stack: https://pokerefx.com/tablas/
 - Free poker courses by level (beginner, advanced, expert: 12 video lessons each, quizzes and an exam): https://pokerefx.com/en/nivel/ · (ES) https://pokerefx.com/nivel/
 - Daily poker quiz (5 tournament hands a day, graded with GTO answers): https://pokerefx.com/en/reto/ · (ES) https://pokerefx.com/reto/
-- Embeddable push/fold widget for your site: https://pokerefx.com/embed/push-fold/
+- Free widgets to embed on your site or blog (daily quiz, push/fold charts): https://pokerefx.com/en/widgets/ · (ES) https://pokerefx.com/widgets/
 
 ## Licence
 
