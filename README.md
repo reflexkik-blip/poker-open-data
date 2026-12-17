@@ -6,7 +6,7 @@ Free, citable Texas Hold'em datasets computed by [PokerEFX](https://pokerefx.com
 | Dataset | What it is | File |
 |---|---|---|
 | [Preflop equity of the 169 hands](preflop-equity/) | All-in preflop equity of every starting hand vs 1, 2 and 5 random hands (Monte Carlo, 6 million deals each) | [`preflop-equity-169.csv`](preflop-equity/preflop-equity-169.csv) |
-| [Push/fold ranges, 6-max ChipEV](push-fold/) | Solver strategy for 2–14 bb stacks: first-in shove/raise/limp/fold for UTG–SB and BB calling vs an SB all-in | [`push-fold-6max-chipev.csv`](push-fold/push-fold-6max-chipev.csv) |
+| [Free push/fold chart, 6-max ChipEV](push-fold/) ([español](push-fold/LEEME.md)) | Solver strategy for 2–14 bb stacks: first-in shove/raise/limp/fold for UTG–SB and BB calling vs an SB all-in | [`push-fold-6max-chipev.csv`](push-fold/push-fold-6max-chipev.csv) |
 
 Interactive versions, explained:
 
