@@ -1,0 +1,39 @@
+Winamax Poker - Tournament "Sample MTT" buyIn: 9€ + 1€ level: 8 - HandId: #0-0-0 - Holdem no limit (400/200/400) - 2026/12/01 21:30:00 UTC
+Table: 'Sample MTT(1)#001' 6-max (real money) Seat #4 is the button
+Seat 1: Alice (15000)
+Seat 2: Bob (9800)
+Seat 3: Carla (21000)
+Seat 4: Hero (12500)
+Seat 5: Dani (7600)
+Seat 6: Eva (16300)
+*** ANTE/BLINDS ***
+Eva posts ante 400
+Dani posts small blind 200
+Eva posts big blind 400
+Dealt to Hero [Ah Qd]
+*** PRE-FLOP ***
+Alice folds
+Bob folds
+Carla folds
+Hero raises 500 to 900
+Dani folds
+Eva calls 500
+*** FLOP *** [Qs 7h 2c]
+Eva checks
+Hero bets 800
+Eva calls 800
+*** TURN *** [Qs 7h 2c][Kd]
+Eva checks
+Hero checks
+*** RIVER *** [Qs 7h 2c Kd][3s]
+Eva bets 2000
+Hero calls 2000
+*** SHOW DOWN ***
+Eva shows [7d 7s] (Three of a kind : 7)
+Hero shows [Ah Qd] (One pair : Q)
+Eva collected 8000 from pot
+*** SUMMARY ***
+Total pot 8000 | No rake
+Board: [Qs 7h 2c Kd 3s]
+Seat 6: Eva (big blind) showed [7d 7s] and won 8000 with Three of a kind : 7
+Seat 4: Hero (button) showed [Ah Qd] and lost with One pair : Q
